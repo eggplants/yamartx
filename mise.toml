@@ -1,8 +1,6 @@
 [tools]
-"aqua:azu/dockerfile-pin" = "1.7.0" # [skip ci]
 go = "1.27"
 goreleaser = "2.20.7"
-pinact = "5.0.2" # [skip ci]
 
 [tasks.pre-commit]
 depends = ["ci"]
